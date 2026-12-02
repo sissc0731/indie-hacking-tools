@@ -82,6 +82,7 @@
 | 渠道 | 适合 |
 |------|------|
 | [Product Hunt](https://producthunt.com) | 海外产品首发 |
+| [BotsTest](https://botstest.com/) | 已公开的机器人产品与具身智能开发工具，可[申请免费目录收录](https://botstest.com/submit/) |
 | [V2EX](https://v2ex.com) | 中文技术社区 |
 | [掘金](https://juejin.cn) | 前端/全栈 |
 | [即刻](https://okjike.com) | 产品/创业话题 |

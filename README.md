@@ -141,6 +141,7 @@ AdSense → 微信赞赏
 - [📋 200+ 免费在线工具](https://github.com/sissc0731/awesome-free-tools)
 - [🔥 Claude Code 资源](https://github.com/sissc0731/awesome-claude-code)
 - [✨ GitHub Profile 美化](https://github.com/sissc0731/beautiful-github-profile)
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ---
 
